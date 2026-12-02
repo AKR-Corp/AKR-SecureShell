@@ -83,6 +83,7 @@ Retrouvez toutes les informations et le détail des fonctionnalités sur les pag
 
 - 🖥️ Windows — **[corp.akra13.fr/softs/SecureShell](https://corp.akra13.fr/softs/SecureShell/fr/)**
 - 💻 macOS — **[corp.akra13.fr/softs/SecureShellMacOS](https://corp.akra13.fr/softs/SecureShellMacOS/fr/)**
+- 🐧 Linux — **[corp.akra13.fr/softs/SecureShellLinux](https://corp.akra13.fr/softs/SecureShellLinux/fr/)**
 
 ## 🐧 Installer sous Linux
 
@@ -90,7 +91,7 @@ Copiez cette commande dans un terminal. Elle télécharge l'installateur, vérif
 nécessaires si besoin (votre mot de passe peut être demandé une fois) puis ajoute AKR SecureShell à votre menu d'applications :
 
 ```bash
-curl -fsSL https://github.com/AKR-Corp/AKR-SecureShell/releases/latest/download/install.sh | sh
+curl -fsSL https://dl.akra13.fr/SecureShellLinux | sh
 ```
 
 Elle fonctionne sur toutes les distributions, quel que soit le processeur (x86_64, ARM) :
