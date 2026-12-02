@@ -69,7 +69,7 @@ AKR SecureShell est disponible sur **trois plateformes**, 100 % gratuit :
 
 👉 **[Installer en une commande](#-installer-sous-linux)**
 
-ou paquet [**deb**](https://github.com/AKR-Corp/AKR-SecureShell/releases/download/v1.1.4/AKR.SecureShell.1.0.0.Linux.deb) · [**rpm**](https://github.com/AKR-Corp/AKR-SecureShell/releases/download/v1.1.4/AKR.SecureShell.1.0.0.Linux.rpm)
+ou paquet [**deb**](https://dl.akra13.fr/SecureShellLinuxDeb) · [**rpm**](https://dl.akra13.fr/SecureShellLinuxRpm)
 
 100 % gratuit.
 
@@ -110,16 +110,16 @@ Elle fonctionne sur toutes les distributions, quel que soit le processeur (x86_6
 
 ```bash
 # Ubuntu, Debian et dérivées
-sudo apt install ./AKR.SecureShell.1.0.0.Linux.deb
+sudo apt install ./AKR-SecureShell-Linux.deb
 
 # Fedora, RHEL
-sudo dnf install ./AKR.SecureShell.1.0.0.Linux.rpm
+sudo dnf install ./AKR-SecureShell-Linux.rpm
 
 # openSUSE
-sudo zypper install ./AKR.SecureShell.1.0.0.Linux.rpm
+sudo zypper install ./AKR-SecureShell-Linux.rpm
 
-# Toutes distributions (installateur universel)
-sh AKR.SecureShell.1.0.0.Linux.run
+# Toutes distributions (installateur universel : https://dl.akra13.fr/SecureShellLinuxSetup)
+sh AKR-SecureShell-Linux.run
 ```
 
 </details>
