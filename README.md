@@ -10,7 +10,7 @@
 ![Platform](https://img.shields.io/badge/plateforme-Windows%20%7C%20macOS%20%7C%20Linux-blue)
 ![Linux](https://img.shields.io/badge/Linux-1.0.0-FCC624?logo=linux&logoColor=black)
 ![Gratuit](https://img.shields.io/badge/prix-Gratuit-brightgreen)
-[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/SecureShell/fr/)
+[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/secureshell/)
 
 [**Télécharger**](#-téléchargement) · [Fonctionnalités](#-fonctionnalités) · [Installer sous Linux](#-installer-sous-linux)
 
@@ -81,9 +81,9 @@ ou paquet [**deb**](https://dl.akra13.fr/SecureShellLinuxDeb) · [**rpm**](https
 
 Retrouvez toutes les informations et le détail des fonctionnalités sur les pages officielles du logiciel :
 
-- 🖥️ Windows — **[corp.akra13.fr/softs/SecureShell](https://corp.akra13.fr/softs/SecureShell/fr/)**
-- 💻 macOS — **[corp.akra13.fr/softs/SecureShellMacOS](https://corp.akra13.fr/softs/SecureShellMacOS/fr/)**
-- 🐧 Linux — **[corp.akra13.fr/softs/SecureShellLinux](https://corp.akra13.fr/softs/SecureShellLinux/fr/)**
+- 🖥️ Windows — **[corp.akra13.fr/produits/secureshell/](https://corp.akra13.fr/produits/secureshell/)**
+- 💻 macOS — **[corp.akra13.fr/produits/secureshell/](https://corp.akra13.fr/produits/secureshell/)**
+- 🐧 Linux — **[corp.akra13.fr/produits/secureshell/](https://corp.akra13.fr/produits/secureshell/)**
 
 ## 🐧 Installer sous Linux
 
