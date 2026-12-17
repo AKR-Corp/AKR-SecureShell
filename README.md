@@ -56,9 +56,9 @@ AKR SecureShell est disponible sur **trois plateformes**, 100 % gratuit :
 </td>
 <td width="33%" align="center" valign="top">
 
-### 💻 Sur macOS
+### 💻 Sur Mac, iPhone et iPad
 
-👉 **[Télécharger AKR SecureShell pour macOS](https://dl.akra13.fr/SecureShellMacOS)**
+👉 **[Télécharger sur l'App Store](https://apps.apple.com/app/akr-secureshell/id6823324000)**
 
 100 % gratuit.
 
