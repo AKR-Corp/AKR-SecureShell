@@ -4,13 +4,13 @@
 
 # AKR SecureShell
 
-**Centralisez et sécurisez vos connexions SSH depuis une interface simple et rapide.**
+**Tous vos serveurs dans une seule fenêtre : état en direct, vrai terminal et fichiers SFTP.**
 
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-SecureShell?label=version&include_prereleases&color=orange)
-![Platform](https://img.shields.io/badge/plateforme-Windows%20%7C%20macOS%20%7C%20Linux-blue)
-![Linux](https://img.shields.io/badge/Linux-1.0.0-FCC624?logo=linux&logoColor=black)
+![Plateformes](https://img.shields.io/badge/plateformes-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20iOS%20%7C%20iPadOS-blue)
 ![Gratuit](https://img.shields.io/badge/prix-Gratuit-brightgreen)
 [![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/secureshell/)
+[![App Store](https://img.shields.io/badge/App%20Store-disponible-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-secureshell/id6823324000)
 
 [**Télécharger**](#-téléchargement) · [Fonctionnalités](#-fonctionnalités) · [Installer sous Linux](#-installer-sous-linux)
 
@@ -26,20 +26,24 @@
 
 ## ✨ À propos
 
-Gérez vos serveurs à distance en toute simplicité avec AKR SecureShell, l'utilitaire performant pour centraliser et sécuriser vos **connexions SSH**, sur **Windows**, **macOS** et **Linux**. Accédez à toutes vos machines d'**un seul clic** grâce à une interface épurée et réactive.
+**AKR SecureShell** réunit tous vos serveurs dans une seule fenêtre : vous voyez **en direct** lesquels répondent, vous ouvrez un **vrai terminal** en un clic et vous gérez leurs **fichiers par SFTP** sans changer d'outil.
+
+Connexion par mot de passe ou **clé SSH**, vérification de l'**empreinte** de chaque serveur, mots de passe chiffrés sur votre appareil, aucun compte et aucune publicité. Disponible sur Windows, Linux, Mac, iPhone et iPad, en 14 langues.
 
 ## 🚀 Fonctionnalités
 
-- **Gestionnaire de profils :** enregistrement sécurisé de vos multiples serveurs.
-- **Connexion rapide :** ouverture de la console en un seul clic.
-- **Support multi-plateforme :** disponible sur Windows, macOS et Linux, pour se connecter à tout serveur SSH.
-- **Migration facile :** export et import chiffrés de vos connexions, compatibles entre Windows, macOS et Linux.
-- **Raccourcis clavier complets :** intégration des commandes standards des terminaux shell.
-- **Console optimisée :** interface fluide pour une saisie de commandes sans latence.
+- **Serveurs en direct :** état et temps de réponse de chaque machine, favoris et groupes ; connexion rapide en tapant `utilisateur@serveur:port`.
+- **Terminal complet :** onglets, recherche dans la sortie, applications plein écran (htop, vim, tmux…).
+- **Fichiers SFTP :** envoi, téléchargement, renommage, droits et modification de fichiers texte, à côté du terminal.
+- **Commandes enregistrées :** vos commandes habituelles lancées en un clic.
+- **Connexions sécurisées :** clé SSH, vérification de l'empreinte et mots de passe chiffrés avec une clé gardée par le système.
+- **Export chiffré :** vos connexions passent d'un appareil à l'autre dans un fichier protégé par phrase secrète.
+- **14 langues :** interface dans votre langue, thème clair ou sombre.
+- **Reprise de la version 1 :** les connexions enregistrées avec la 1.x sont reprises telles quelles.
 
 ## 📥 Téléchargement
 
-AKR SecureShell est disponible sur **trois plateformes**, 100 % gratuit :
+AKR SecureShell est disponible sur **Windows, Linux et l'App Store**, 100 % gratuit :
 
 <div align="center">
 
@@ -51,7 +55,7 @@ AKR SecureShell est disponible sur **trois plateformes**, 100 % gratuit :
 
 👉 **[Télécharger AKR SecureShell pour Windows](https://dl.akra13.fr/AKRSecureShell)**
 
-100 % gratuit.
+Mises à jour automatiques.
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -60,7 +64,7 @@ AKR SecureShell est disponible sur **trois plateformes**, 100 % gratuit :
 
 👉 **[Télécharger sur l'App Store](https://apps.apple.com/app/akr-secureshell/id6823324000)**
 
-100 % gratuit.
+macOS · iOS · iPadOS
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -69,9 +73,7 @@ AKR SecureShell est disponible sur **trois plateformes**, 100 % gratuit :
 
 👉 **[Installer en une commande](#-installer-sous-linux)**
 
-ou paquet [**deb**](https://dl.akra13.fr/SecureShellLinuxDeb) · [**rpm**](https://dl.akra13.fr/SecureShellLinuxRpm)
-
-100 % gratuit.
+ou paquet [**deb**](https://dl.akra13.fr/SecureShellLinuxDeb) · [**rpm**](https://dl.akra13.fr/SecureShellLinuxRpm) · [**AppImage**](https://dl.akra13.fr/SecureShellLinuxAppImage)
 
 </td>
 </tr>
@@ -79,62 +81,43 @@ ou paquet [**deb**](https://dl.akra13.fr/SecureShellLinuxDeb) · [**rpm**](https
 
 </div>
 
-Retrouvez toutes les informations et le détail des fonctionnalités sur les pages officielles du logiciel :
-
-- 🖥️ Windows — **[corp.akra13.fr/produits/secureshell/](https://corp.akra13.fr/produits/secureshell/)**
-- 💻 macOS — **[corp.akra13.fr/produits/secureshell/](https://corp.akra13.fr/produits/secureshell/)**
-- 🐧 Linux — **[corp.akra13.fr/produits/secureshell/](https://corp.akra13.fr/produits/secureshell/)**
+Retrouvez toutes les informations et le détail des fonctionnalités sur la page officielle du logiciel :
+**[corp.akra13.fr/produits/secureshell](https://corp.akra13.fr/produits/secureshell/)**
 
 ## 🐧 Installer sous Linux
 
-Copiez cette commande dans un terminal. Elle télécharge l'installateur, vérifie son empreinte, installe les composants
-nécessaires si besoin (votre mot de passe peut être demandé une fois) puis ajoute AKR SecureShell à votre menu d'applications :
+Copiez cette commande dans un terminal :
 
 ```bash
 curl -fsSL https://dl.akra13.fr/SecureShellLinux | sh
 ```
 
-Elle fonctionne sur toutes les distributions, quel que soit le processeur (x86_64, ARM) :
+Elle choisit le paquet adapté à votre distribution, vérifie son empreinte, l'installe et remplace l'ancienne version 1.x
+si elle est présente (vos connexions enregistrées sont conservées). Votre mot de passe peut être demandé une fois.
 
-| Distribution | Installation | Testé sur |
-|---|---|---|
-| Ubuntu, Debian, Linux Mint et dérivées | paquets du système | Ubuntu 20.04, 22.04 et 24.04, Debian 12 et 13 |
-| Fedora, RHEL, AlmaLinux, Rocky | paquets du système | Fedora 45, AlmaLinux 9 |
-| openSUSE | paquets du système | Leap 16, Tumbleweed |
-| Arch, Manjaro, Alpine, Void | paquets du système | Arch, Alpine, Void |
-| Fedora Silverblue, Bazzite, SteamOS et autres systèmes immuables | Flatpak, automatiquement | Flatpak (GNOME 50) |
-| NixOS | Nix, automatiquement | Nix |
+| Distribution | Format installé |
+|---|---|
+| Ubuntu, Debian, Linux Mint et dérivées | paquet **deb** |
+| Fedora, RHEL, AlmaLinux, Rocky, openSUSE | paquet **rpm** |
+| Toutes les autres, et les systèmes en lecture seule (SteamOS, Silverblue, Bazzite…) | **AppImage**, dans votre dossier personnel |
+
+Un Linux **x86_64** est nécessaire. Pour imposer un format : `curl -fsSL https://dl.akra13.fr/SecureShellLinux | AKR_FORMAT=appimage sh` (ou `deb`, `rpm`).
 
 <details>
 <summary><b>Installation manuelle</b></summary>
 
+Téléchargez le paquet ([deb](https://dl.akra13.fr/SecureShellLinuxDeb), [rpm](https://dl.akra13.fr/SecureShellLinuxRpm) ou [AppImage](https://dl.akra13.fr/SecureShellLinuxAppImage)), puis :
+
 ```bash
 # Ubuntu, Debian et dérivées
-sudo apt install ./AKR-SecureShell-Linux.deb
+sudo apt install ./<paquet téléchargé>.deb
 
 # Fedora, RHEL
-sudo dnf install ./AKR-SecureShell-Linux.rpm
+sudo dnf install ./<paquet téléchargé>.rpm
 
-# openSUSE
-sudo zypper install ./AKR-SecureShell-Linux.rpm
-
-# Toutes distributions (installateur universel : https://dl.akra13.fr/SecureShellLinuxSetup)
-sh AKR-SecureShell-Linux.run
+# AppImage (toutes distributions)
+chmod +x <fichier téléchargé>.AppImage && ./<fichier téléchargé>.AppImage
 ```
-
-</details>
-
-<details>
-<summary><b>Désinstallation</b></summary>
-
-```bash
-akr-secureshell --uninstall          # installation par la commande ou par le .run
-sudo apt remove akr-secureshell      # deb
-sudo dnf remove akr-secureshell      # rpm, Fedora
-sudo zypper remove akr-secureshell   # rpm, openSUSE
-```
-
-Vos connexions enregistrées sont conservées.
 
 </details>
 
@@ -143,7 +126,7 @@ Vos connexions enregistrées sont conservées.
 
 - **Mots de passe :** chiffrés, avec la clé rangée dans le trousseau de votre bureau (GNOME, KDE…).
 - **Depuis Windows ou macOS :** utilisez **Exporter** puis **Importer** pour retrouver toutes vos connexions.
-- **Raccourcis du terminal :** Ctrl+Maj+C / Ctrl+Maj+V pour copier / coller ; la sélection se colle aussi au clic milieu.
+- **Mises à jour :** l'application vous propose elle-même les nouvelles versions.
 - **Un problème ?** [Signalez-le ici](https://github.com/AKR-Corp/AKR-SecureShell/issues) en précisant votre distribution et votre bureau.
 
 </details>
