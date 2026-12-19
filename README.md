@@ -33,6 +33,7 @@ Connexion par mot de passe ou **clé SSH**, vérification de l'**empreinte** de 
 ## 🚀 Fonctionnalités
 
 - **Serveurs en direct :** état et temps de réponse de chaque machine, favoris et groupes ; connexion rapide en tapant `utilisateur@serveur:port`.
+- **Recherche sur le réseau :** les machines SSH de votre réseau local et de vos VPN (NetBird, Tailscale, WireGuard, ZeroTier) trouvées pour vous, à ajouter en un clic.
 - **Terminal complet :** onglets, recherche dans la sortie, applications plein écran (htop, vim, tmux…).
 - **Fichiers SFTP :** envoi, téléchargement, renommage, droits et modification de fichiers texte, à côté du terminal.
 - **Commandes enregistrées :** vos commandes habituelles lancées en un clic.
